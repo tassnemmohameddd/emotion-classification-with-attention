@@ -1,0 +1,33 @@
+# ============================================================
+# Emotion Classification with Attention — المتطلبات
+# ============================================================
+# نصيحة: اعملي virtual environment قبل ما تنزلي المكتبات دي:
+#   python -m venv venv
+#   venv\Scripts\activate        (ويندوز)
+#   source venv/bin/activate     (ماك/لينكس)
+#   pip install -r requirements.txt
+
+# --- المعالجة الأساسية للداتا ---
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# --- الموديلات القائمة على LSTM/GRU/BiLSTM+Attention ---
+tensorflow>=2.15.0        # لو مفيش GPU عندك، استخدمي tensorflow-cpu بدلها
+
+# --- موديل الـ Transformer (DistilBERT) ---
+transformers>=4.38.0
+torch>=2.1.0              # لو عندك GPU وكارت NVIDIA، ركّبي نسخة CUDA من:
+                           # https://pytorch.org/get-started/locally/
+datasets>=2.17.0           # لتنزيل GoEmotions من HuggingFace
+
+# --- التقييم والرسم ---
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# --- الـ Deployment ---
+streamlit>=1.30.0
+# gradio>=4.15.0           # لو عايزة تستخدمي Gradio بدل Streamlit، شيلي الكومنت ده
+
+# --- اختياري: لو هتنزلي GloVe عن طريق gensim بدل التنزيل اليدوي ---
+gensim>=4.3.0
